@@ -6324,3 +6324,6 @@ GFS（Google File System，谷歌文件系统）是谷歌提出的一种专有�
 
 ## Chrome 1.0 发布
 2008 年 12 月 11 日，Chrome 1.0 发布。Chrome 是由谷歌开发的跨平台免费专有网络浏览器，使用内置了高性能 JavaScript 引擎 V8 的 Blink 作为浏览器渲染引擎。Chrome 基于开源软件项目 Chromium，其他基于该项目的知名浏览器还包括 Edge 和 Opera。
+
+## Chrome 1.0 发布
+2008 年 12 月 11 日，Chrome 1.0 发布。Chrome 是由谷歌开发的跨平台免费专有网络浏览器，使用内置了高性能 JavaScript 引擎 V8 的 Blink 作为浏览器渲染引擎。Chrome 基于开源软件项目 Chromium，其他基于该项目的知名浏览器还包括 Edge 和 Opera。
